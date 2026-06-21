@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>华体会 · 用途识别卡</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #f9f8f6;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            color: #1e1e1e;
+            line-height: 1.7;
+            padding: 3rem 1.25rem;
+        }
+        .page {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        /* 主视觉 极简分割 */
+        .hero {
+            padding: 2.2rem 0 1.8rem;
+            border-bottom: 1px solid #e0ddd8;
+        }
+        .hero h1 {
+            font-size: 2.4rem;
+            font-weight: 450;
+            letter-spacing: -0.02em;
+            color: #1d1c1a;
+            line-height: 1.2;
+            margin-bottom: 0.75rem;
+        }
+        .hero .sub {
+            font-size: 1.05rem;
+            color: #5d5a55;
+            max-width: 600px;
+        }
+
+        /* 卡片通用 */
+        .card-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 1.8rem;
+            margin: 2.6rem 0;
+        }
+        .card {
+            background: #ffffff;
+            padding: 1.8rem 2rem;
+            border-radius: 20px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.02), 0 1px 4px rgba(0, 0, 0, 0.02);
+            transition: box-shadow 0.25s;
+            border: 1px solid #eeeae5;
+        }
+        .card:hover {
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+        }
+        .card h2 {
+            font-size: 1.4rem;
+            font-weight: 470;
+            letter-spacing: -0.01em;
+            margin-bottom: 1rem;
+            padding-bottom: 0.3rem;
+            border-bottom: 1px solid #eae7e1;
+            display: inline-block;
+        }
+        .card p, .card li {
+            font-size: 0.98rem;
+            color: #2d2b28;
+        }
+        .card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .card li {
+            padding: 0.3rem 0;
+            position: relative;
+            padding-left: 1.4rem;
+        }
+        .card li::before {
+            content: "·";
+            position: absolute;
+            left: 0.3rem;
+            color: #b3aaa0;
+            font-weight: 700;
+        }
+
+        /* 人群卡片微调 */
+        .two-col {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+            margin-top: 0.6rem;
+        }
+        .tag {
+            background: #f3f0eb;
+            padding: 0.3rem 1.2rem;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            color: #2b2825;
+            display: inline-block;
+        }
+
+        /* 链接段落 */
+        .link-paragraph {
+            margin: 2.4rem 0 2.2rem;
+            padding: 1.4rem 0;
+            border-top: 1px solid #e0ddd8;
+            border-bottom: 1px solid #e0ddd8;
+            font-size: 1rem;
+            color: #2b2926;
+        }
+        .link-paragraph a {
+            color: #1d3b5c;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            text-decoration-color: #cbc4ba;
+            font-weight: 470;
+            transition: color 0.2s;
+        }
+        .link-paragraph a:hover {
+            color: #0a1f33;
+            text-decoration-color: #8f867a;
+        }
+
+        /* 提示区 (类比FAQ摘要) */
+        .note-box {
+            background: #f4f1ed;
+            padding: 1.6rem 2rem;
+            border-radius: 24px;
+            margin: 2rem 0 1.6rem;
+        }
+        .note-box h3 {
+            font-size: 1.1rem;
+            font-weight: 480;
+            margin-bottom: 0.6rem;
+            color: #1a1a18;
+        }
+        .note-box p {
+            font-size: 0.95rem;
+            color: #3e3b36;
+        }
+
+        /* 响应式 */
+        @media (max-width: 500px) {
+            body {
+                padding: 1.8rem 1rem;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .card {
+                padding: 1.4rem 1.5rem;
+            }
+            .note-box {
+                padding: 1.2rem 1.4rem;
+            }
+            .link-paragraph {
+                font-size: 0.95rem;
+            }
+        }
+        @media (min-width: 900px) {
+            .page {
+                max-width: 780px;
+            }
+        }
+
+        /* 极简 spacer */
+        hr {
+            border: none;
+            border-top: 1px solid #e8e4dd;
+            margin: 1.4rem 0;
+            opacity: 0.6;
+        }
+        .footnote {
+            color: #807a72;
+            font-size: 0.8rem;
+            text-align: center;
+            margin-top: 3rem;
+            letter-spacing: 0.02em;
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <!-- 主视觉 -->
+    <div class="hero">
+        <h1>华体会 · 快速识别</h1>
+        <div class="sub">一个偏向内容聚合与轻工具的平台，适合先看一眼再决定是否深入。下面用几张卡片拆解它的日常用途。</div>
+    </div>
+
+    <!-- 信息卡片区 -->
+    <div class="card-grid">
+
+        <!-- 用途卡片：主用途 -->
+        <div class="card">
+            <h2>常见用途</h2>
+            <p>许多人把<a href="https://zhsite-hth.com.cn" style="text-decoration:underline; color:inherit; text-decoration-color:#cbc4ba; text-underline-offset:2px;">华体会</a>当作信息汇集的中转站——浏览资讯、查找条目、偶尔使用内置的轻量工具。页面结构偏重索引，内容归类明确，适合快速定位。</p>
+            <ul style="margin-top:0.8rem;">
+                <li>分类浏览 + 关键词检索</li>
+                <li>轻量交互（订阅 / 收藏 / 标记）</li>
+                <li>部分板块支持用户内容筛选</li>
+            </ul>
+        </div>
+
+        <!-- 适合人群 微卡片 -->
+        <div class="card">
+            <h2>适合人群</h2>
+            <div class="two-col">
+                <span class="tag">信息整理型</span>
+                <span class="tag">轻度研究者</span>
+                <span class="tag">日常浏览者</span>
+                <span class="tag">内容收集者</span>
+            </div>
+            <p style="margin-top:1rem; color:#3d3a35;">不追求实时刷新，但对内容结构有要求的用户，更容易在这里找到节奏。</p>
+        </div>
+
+        <!-- 场景卡片：什么时候会用到 -->
+        <div class="card">
+            <h2>典型场景</h2>
+            <ul>
+                <li>需要快速查阅某个主题的汇总信息</li>
+                <li>想在一处保存分散的链接或笔记</li>
+                <li>轻量协作——共享一个主题列表或资源集</li>
+                <li>日常内容筛选与归档</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 自然链接段落（嵌入句子，无“进入/点击”等词） -->
+    <div class="link-paragraph">
+        如果之前没接触过，可以从一个简单的条目入手：打开 <a href="https://zhsite-hth.com.cn">华体会</a> 首页，左上角通常有导航分区。每个区域都围绕一个核心话题展开，结构比一般门户克制，信息密度适中。花几分钟划一遍，大致就能判断它是否符合你的使用习惯。
+    </div>
+
+    <!-- 提示 / FAQ摘要 -->
+    <div class="note-box">
+        <h3>几个常见疑问</h3>
+        <p><strong>是否需要注册？</strong> 浏览大部分内容无需账号，少数收藏或订阅功能会提示登录。</p>
+        <p style="margin-top:0.6rem;"><strong>信息更新频率？</strong> 网站内容由维护方定期整理，偏向稳健更新而非实时流。适合不追求秒级刷新的读者。</p>
+        <p style="margin-top:0.6rem;"><strong>移动端适配？</strong> 页面在手机上可正常阅读，卡片布局会自动收窄，功能入口保持不变。</p>
+    </div>
+
+    <!-- 极简脚注（仅占位，不破坏设计） -->
+    <div class="footnote">
+        · 简洁识别 · 不预设
+    </div>
+
+</div>
+</body>
+</html>
