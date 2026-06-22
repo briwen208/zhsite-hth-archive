@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>开元棋牌 – 产品说明</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      color: #1e2a3a;
+      background: #f4f6fb;
+    }
+    /* 深色头图 hero */
+    .hero {
+      background: linear-gradient(135deg, #0b1a2e 0%, #1d2f44 100%);
+      color: #e7edf5;
+      padding: 5rem 2rem 4rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -20px;
+      left: 0;
+      width: 100%;
+      height: 40px;
+      background: #f4f6fb;
+      border-radius: 50% 50% 0 0;
+    }
+    .hero h1 {
+      font-size: 2.6rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      margin-bottom: 0.5rem;
+    }
+    .hero h1 small {
+      font-size: 1.2rem;
+      font-weight: 300;
+      display: block;
+      margin-top: 0.2rem;
+      color: #9bb7d4;
+    }
+    .hero p {
+      max-width: 700px;
+      margin: 1.2rem auto 0;
+      font-size: 1.1rem;
+      color: #cbdbe9;
+      line-height: 1.7;
+    }
+    .hero .tagline {
+      display: inline-block;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      padding: 0.3rem 1rem;
+      border-radius: 30px;
+      font-size: 0.9rem;
+      letter-spacing: 2px;
+      color: #b0cce0;
+      margin-top: 1.5rem;
+    }
+    /* 浅色正文区 */
+    .content {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 2rem 2.2rem;
+      box-shadow: 0 8px 28px rgba(0,0,0,0.04);
+      margin-bottom: 2rem;
+      transition: box-shadow 0.2s;
+    }
+    .card:hover {
+      box-shadow: 0 12px 32px rgba(0,20,50,0.08);
+    }
+    .card h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #0f263a;
+      border-left: 4px solid #3273a8;
+      padding-left: 0.75rem;
+      margin-bottom: 1.2rem;
+    }
+    .card h3 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #1d3f5c;
+      margin-top: 1.2rem;
+      margin-bottom: 0.4rem;
+    }
+    .card p {
+      margin-bottom: 0.8rem;
+      color: #2c3e50;
+    }
+    .card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0.8rem 0 1rem;
+    }
+    .card ul li {
+      padding: 0.4rem 0 0.4rem 1.8rem;
+      position: relative;
+      color: #1e3a4b;
+    }
+    .card ul li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: #3273a8;
+      font-weight: bold;
+    }
+    .highlights {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 1.5rem;
+      margin-top: 1.2rem;
+    }
+    .highlights .item {
+      background: #f7faff;
+      border-radius: 18px;
+      padding: 1.2rem;
+      border: 1px solid #e8edf6;
+    }
+    .highlights .item h4 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #0f2a40;
+      margin-bottom: 0.2rem;
+    }
+    .highlights .item p {
+      font-size: 0.9rem;
+      color: #3b5063;
+      margin: 0;
+    }
+    .faq-item {
+      border-bottom: 1px solid #e2e9f0;
+      padding: 0.9rem 0;
+    }
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+    .faq-item .q {
+      font-weight: 600;
+      color: #1d364a;
+    }
+    .faq-item .a {
+      margin-top: 0.2rem;
+      color: #415a6d;
+      font-size: 0.95rem;
+    }
+    .note-box {
+      background: #f1f5fa;
+      border-radius: 16px;
+      padding: 1.2rem 1.5rem;
+      font-size: 0.95rem;
+      color: #2f4a5e;
+      border-left: 5px solid #6f8fa8;
+      margin: 1.5rem 0 0.5rem;
+    }
+    .note-box strong {
+      color: #1d405b;
+    }
+    a {
+      color: #1d6f9c;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.15s, border-bottom 0.1s;
+      border-bottom: 1px solid transparent;
+    }
+    a:hover {
+      color: #0b4a6e;
+      border-bottom: 1px solid #0b4a6e;
+    }
+    .footer {
+      text-align: center;
+      padding: 2rem 1rem 2.5rem;
+      color: #6a7f91;
+      font-size: 0.9rem;
+      border-top: 1px solid #dce3ec;
+      margin-top: 2rem;
+    }
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .hero p {
+        font-size: 1rem;
+      }
+      .highlights {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+      .card {
+        padding: 1.5rem;
+      }
+      .content {
+        padding: 1.5rem 1rem 3rem;
+      }
+    }
+    @media (max-width: 480px) {
+      .hero {
+        padding: 3rem 1.2rem 3rem;
+      }
+      .hero h1 {
+        font-size: 1.7rem;
+      }
+      .card h2 {
+        font-size: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <h1>开元棋牌 <small>产品说明 · 快速识别</small></h1>
+    <p>一站式棋牌游戏平台，整合经典棋牌、休闲竞技与实时对战体验。面向期望快速了解平台内容与使用方式的用户，提供清晰的功能概览与场景参考。</p>
+    <span class="tagline">棋牌 · 竞技 · 陪伴</span>
+  </section>
+
+  <div class="content">
+    <div class="card">
+      <h2>平台摘要</h2>
+      <p><a href="https://beta-kygame.com">开元棋牌</a> 是一个以棋牌类游戏为核心的线上平台，覆盖从传统扑克、麻将到多种休闲棋牌玩法。平台注重游戏流程的清晰与规则的透明，适合不同经验层次的用户快速融入。界面设计力求降低认知负担，让玩家能聚焦于对局本身。</p>
+      <p>无论你是寻找日常消遣的棋牌爱好者，还是希望尝试新对局模式的老玩家，平台均提供多样的桌位与节奏选项。</p>
+    </div>
+
+    <div class="card">
+      <h2>核心亮点</h2>
+      <div class="highlights">
+        <div class="item">
+          <h4>经典玩法全覆盖</h4>
+          <p>斗地主、德州扑克、麻将、炸金花、棋牌变体等，均保留核心规则之余加入适量创新。</p>
+        </div>
+        <div class="item">
+          <h4>快速开局与观战</h4>
+          <p>无需冗长等待，支持快速匹配及旁观模式，适合碎片时间或学习阶段使用。</p>
+        </div>
+        <div class="item">
+          <h4>多端适应体验</h4>
+          <p>页面响应式设计，在桌面、平板、手机端均可保持基本功能与视觉一致。</p>
+        </div>
+      </div>
+      <div class="note-box">
+        <strong>提示：</strong> 平台不含有任何形式的现金交易、虚拟币兑换或博彩内容。所有对局均为虚拟积分或娱乐模式，请理性参与，享受棋牌本身的策略乐趣。
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>使用建议</h2>
+      <p>如果你是初次接触该平台，建议从以下几方面入手：</p>
+      <ul>
+        <li><strong>浏览规则说明</strong> — 每款游戏均配有简要的规则和牌型介绍，可先阅读再入场。</li>
+        <li><strong>利用观战模式</strong> — 在不熟悉对局节奏时，观战是低压力了解环境的好方法。</li>
+        <li><strong>调节对局参数</strong> — 多数游戏支持调整局时、人数或难度，按自己节奏选择即可。</li>
+        <li><strong>保持账号简单</strong> — 使用常用邮箱或快速注册即可体验所有功能，无需绑定过多信息。</li>
+      </ul>
+      <p style="margin-top:0.6rem;">更多细节可于平台内直接查阅帮助板块，或通过 <a href="https://beta-kygame.com">开元棋牌</a> 主页探索具体游戏。</p>
+    </div>
+
+    <div class="card">
+      <h2>常见问题摘要</h2>
+      <div class="faq-item">
+        <div class="q">▸ 是否需要下载客户端？</div>
+        <div class="a">不需要。平台基于网页运行，现代浏览器打开即用，无需安装额外软件。</div>
+      </div>
+      <div class="faq-item">
+        <div class="q">▸ 游戏是否有真人玩家匹配？</div>
+        <div class="a">部分游戏提供与其他真人玩家匹配的功能，同时保留与机器人对局的选择，适合不同偏好。</div>
+      </div>
+      <div class="faq-item">
+        <div class="q">▸ 积分或等级的意义是什么？</div>
+        <div class="a">积分仅用于记录对局表现与等级标识，无任何现实价值，也不支持任何形式的转移或兑换。</div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom:0;">
+      <h2>可信访问说明</h2>
+      <p>本页面为产品介绍用途。<a href="https://beta-kygame.com">开元棋牌</a> 属于正规棋牌娱乐平台，所有数据与游戏逻辑均在服务端处理，确保基础公平性。用户无需提供敏感个人信息即可参与大部分内容。建议在网络环境稳定的情况下访问，以获得流畅体验。</p>
+      <p style="margin-top:0.5rem; font-size:0.95rem; color:#3b566a;">—— 如果对某款游戏的具体规则有疑问，可以在平台内直接查看帮助，或通过游戏内反馈渠道提出。</p>
+    </div>
+
+    <div class="footer">
+      产品说明页 · 仅用于信息展示 · 无商业引导
+    </div>
+  </div>
+</body>
+</html>
